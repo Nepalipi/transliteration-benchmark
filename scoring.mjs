@@ -1,6 +1,6 @@
 const normalize = text => text.trim().normalize('NFC');
 
-function levenshtein(left, right) {
+export function levenshtein(left, right) {
   const a = [...left];
   const b = [...right];
   let row = Array.from({ length: b.length + 1 }, (_, index) => index);

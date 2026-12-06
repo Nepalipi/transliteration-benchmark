@@ -1,8 +1,8 @@
 {
   "name": "nepalipi-transliteration-benchmark",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Reproducible Roman-to-Nepali word benchmark",
+  "description": "Reproducible Roman-to-Nepali word and sentence benchmarks",
   "engines": { "node": ">=22" },
   "scripts": { "test": "node --test" }
 }
